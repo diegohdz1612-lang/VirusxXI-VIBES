@@ -1,0 +1,325 @@
+{
+	"children": {
+		"node": {
+			"level-name": {
+				"attributes": {
+					"scale": 0,
+					"actions": [
+						{
+							"type": "ScaleTo",
+							"duration": 0.5,
+							"value": 1,
+							"easing": "BackOut"
+						}
+					]
+				}
+			},
+			"right-button-menu": {
+				"attributes": {
+					"opacity": 0,
+					"actions": [
+						{
+							"type": "Sequence",
+							"actions": [
+								{
+									"type": "MoveBy",
+									"duration": 0,
+									"value": {
+										"x": 80,
+										"y": 0
+											}
+								},
+								{
+									"type": "FadeIn",
+										"duration": 1.2
+								},
+								{
+									"type": "MoveBy",
+									"duration": 1,
+									"value": {
+										"x": -80,
+										"y": 0
+									},
+									"easing": "BackOut"
+								}
+							]
+						}
+					]
+				}
+			},
+			"normal-progress-bar": {
+				"attributes": {
+					"scale": 0,
+					"actions": [
+						{
+							"type": "Sequence",
+							"actions": [
+								{
+									"type": "ScaleTo",
+									"duration": 0.2,
+									"value": 0
+								},
+								{
+									"type": "ScaleTo",
+									"duration": 0.5,
+									"value": 1,
+									"easing": "BackOut"
+								}
+							]
+						}
+					]
+				}
+			},
+			"practice-progress-bar": {
+				"attributes": {
+					"scale": 0,
+					"actions": [
+						{
+							"type": "Sequence",
+							"actions": [
+								{
+									"type": "ScaleTo",
+									"duration": 0.4,
+									"value": 0
+								},
+								{
+									"type": "ScaleTo",
+									"duration": 0.5,
+									"value": 1,
+									"easing": "BackOut"
+								}
+							]
+						}
+					]
+				}
+			},
+			"normal-progress-label": {
+				"attributes": {
+					"scale": 0,
+					"actions": [
+						{
+							"type": "Sequence",
+							"actions": [
+								{
+									"type": "ScaleTo",
+									"duration": 0.2,
+									"value": 0
+								},
+								{
+									"type": "ScaleTo",
+									"duration": 0.5,
+									"value": 0.5,
+									"easing": "BackOut"
+								}
+							]
+						}
+					]
+				}
+			},
+			"practice-progress-label": {
+				"attributes": {
+					"scale": 0,
+					"actions": [
+						{
+							"type": "Sequence",
+							"actions": [
+								{
+									"type": "ScaleTo",
+									"duration": 0.4,
+									"value": 0
+								},
+								{
+									"type": "ScaleTo",
+									"duration": 0.5,
+									"value": 0.5,
+									"easing": "BackOut"
+								}
+							]
+						}
+					]
+				}
+			},
+			"normal-mode-label": {
+				"attributes": {
+					"scale": 0,
+					"actions": [
+						{
+							"type": "Sequence",
+							"actions": [
+								{
+									"type": "ScaleTo",
+									"duration": 0.1,
+									"value": 0
+								},
+								{
+									"type": "ScaleTo",
+									"duration": 0.5,
+									"value": 0.5,
+									"easing": "BackOut"
+								}
+							]
+						}
+					]
+				}
+			},
+			"practice-mode-label": {
+				"attributes": {
+					"scale": 0,
+					"actions": [
+						{
+							"type": "Sequence",
+							"actions": [
+								{
+									"type": "ScaleTo",
+									"duration": 0.3,
+									"value": 0
+								},
+								{
+									"type": "ScaleTo",
+									"duration": 0.5,
+									"value": 0.5,
+									"easing": "BackOut"
+								}
+							]
+						}
+					]
+				}
+			},
+			"music-slider": {
+				"attributes": {
+					"opacity": 0,
+					"actions": [
+						{
+							"type": "Sequence",
+							"actions": [
+								{
+									"type": "MoveBy",
+									"duration": 0,
+									"value": {
+										"x": 0,
+										"y": -150
+											}
+								},
+								{
+									"type": "FadeIn",
+										"duration": 0.3
+								},
+								{
+									"type": "MoveBy",
+									"duration": 1,
+									"value": {
+										"x": 0,
+										"y": 150
+									},
+									"easing": "BackOut"
+								}
+							]
+						}
+					]
+				}
+			},
+			"sfx-slider": {
+				"attributes": {
+					"opacity": 0,
+					"actions": [
+						{
+							"type": "Sequence",
+							"actions": [
+								{
+									"type": "MoveBy",
+									"duration": 0,
+									"value": {
+										"x": 0,
+										"y": -150
+											}
+								},
+								{
+									"type": "FadeIn",
+										"duration": 0.5
+								},
+								{
+									"type": "MoveBy",
+									"duration": 1,
+									"value": {
+										"x": 0,
+										"y": 150
+									},
+									"easing": "BackOut"
+								}
+							]
+						}
+					]
+				}
+			},
+			"music-label": {
+				"attributes": {
+					"scale": 0,
+					"actions": [
+						{
+							"type": "Sequence",
+							"actions": [
+								{
+									"type": "ScaleTo",
+									"duration": 1,
+									"value": 0
+								},
+								{
+									"type": "ScaleTo",
+									"duration": 0.5,
+									"value": 0.5,
+									"easing": "BackOut"
+								}
+							]
+						}
+					]
+				}
+			},
+			"sfx-label": {
+				"attributes": {
+					"scale": 0,
+					"actions": [
+						{
+							"type": "Sequence",
+							"actions": [
+								{
+									"type": "ScaleTo",
+									"duration": 1.2,
+									"value": 0
+								},
+								{
+									"type": "ScaleTo",
+									"duration": 0.5,
+									"value": 0.5,
+									"easing": "BackOut"
+								}
+							]
+						}
+					]
+				}
+			},
+			"play-time": {
+				"attributes": {
+					"scale": 0,
+					"actions": [
+						{
+							"type": "Sequence",
+							"actions": [
+								{
+									"type": "ScaleTo",
+									"duration": 0.2,
+									"value": 0
+								},
+								{
+									"type": "ScaleTo",
+									"duration": 0.5,
+									"value": 0.7,
+									"easing": "BackOut"
+								}
+							]
+						}
+					]
+				}
+			}
+		}
+	}
+}

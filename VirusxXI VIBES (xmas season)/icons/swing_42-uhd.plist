@@ -1,0 +1,71 @@
+<?xml version="1.0"?>
+<plist version="1.0">
+    <dict>
+        <key>frames</key>
+        <dict>
+            <key>swing_42_001.png</key>
+            <dict>
+                <key>spriteOffset</key>
+                <string>{-6,2}</string>
+                <key>spriteSize</key>
+                <string>{127,120}</string>
+                <key>spriteSourceSize</key>
+                <string>{144,124}</string>
+                <key>textureRect</key>
+                <string>{{2,132},{127,120}}</string>
+                <key>textureRotated</key>
+                <false />
+            </dict>
+            <key>swing_42_2_001.png</key>
+            <dict>
+                <key>spriteOffset</key>
+                <string>{-33,18}</string>
+                <key>spriteSize</key>
+                <string>{62,72}</string>
+                <key>spriteSourceSize</key>
+                <string>{136,114}</string>
+                <key>textureRect</key>
+                <string>{{133,132},{62,72}}</string>
+                <key>textureRotated</key>
+                <false />
+            </dict>
+            <key>swing_42_extra_001.png</key>
+            <dict>
+                <key>spriteOffset</key>
+                <string>{9,-4}</string>
+                <key>spriteSize</key>
+                <string>{89,53}</string>
+                <key>spriteSourceSize</key>
+                <string>{120,112}</string>
+                <key>textureRect</key>
+                <string>{{140,2},{89,53}}</string>
+                <key>textureRotated</key>
+                <true />
+            </dict>
+            <key>swing_42_glow_001.png</key>
+            <dict>
+                <key>spriteOffset</key>
+                <string>{-5,2}</string>
+                <key>spriteSize</key>
+                <string>{134,126}</string>
+                <key>spriteSourceSize</key>
+                <string>{152,132}</string>
+                <key>textureRect</key>
+                <string>{{2,2},{134,126}}</string>
+                <key>textureRotated</key>
+                <false />
+            </dict>
+        </dict>
+        <key>metadata</key>
+        <dict>
+            <key>format</key>
+            <integer>3</integer>
+            <key>realTextureFileName</key>
+            <string>icons/swing_42-uhd.png</string>
+            <key>size</key>
+            <string>{197, 254}</string>
+            <key>textureFileName</key>
+            <string>icons/swing_42-uhd.png</string>
+        </dict>
+    </dict>
+</plist>

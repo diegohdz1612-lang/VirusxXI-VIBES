@@ -1,0 +1,502 @@
+{
+	"after-transition": {
+		"children": {
+			"node": {
+				"creator-buttons-menu": {
+					"children": {
+						"node": {
+							"create-button": {
+								"attributes": {
+									"scale": 0,
+									"actions": [
+										{
+											"type": "ScaleTo",
+											"duration": 0.5,
+											"value": 1,
+											"easing": "BackOut"
+										}
+									]
+								}
+							},
+							"saved-button": {
+								"attributes": {
+									"scale": 0,
+									"actions": [
+										{
+											"type": "Sequence",
+											"actions": [
+												{
+													"type": "ScaleTo",
+													"duration": 0.1,
+													"value": 0
+												},
+												{
+													"type": "ScaleTo",
+													"duration": 0.5,
+													"value": 1,
+													"easing": "BackOut"
+												}
+											]
+										}
+									]
+								}
+							},
+							"scores-button": {
+								"attributes": {
+									"scale": 0,
+									"actions": [
+										{
+											"type": "Sequence",
+											"actions": [
+												{
+													"type": "ScaleTo",
+													"duration": 0.2,
+													"value": 0
+												},
+												{
+													"type": "ScaleTo",
+													"duration": 0.5,
+													"value": 1,
+													"easing": "BackOut"
+												}
+											]
+										}
+									]
+								}
+							},
+							"quests-button": {
+								"attributes": {
+									"scale": 0,
+									"actions": [
+										{
+											"type": "Sequence",
+											"actions": [
+												{
+													"type": "ScaleTo",
+													"duration": 0.3,
+													"value": 0
+												},
+												{
+													"type": "ScaleTo",
+													"duration": 0.5,
+													"value": 1,
+													"easing": "BackOut"
+												}
+											]
+										}
+									]
+								}
+							},
+							"versus-button": {
+								"attributes": {
+									"scale": 0,
+									"actions": [
+										{
+											"type": "Sequence",
+											"actions": [
+												{
+													"type": "ScaleTo",
+													"duration": 0.4,
+													"value": 0
+												},
+												{
+													"type": "ScaleTo",
+													"duration": 0.5,
+													"value": 1,
+													"easing": "BackOut"
+												}
+											]
+										}
+									]
+								}
+							},
+							"map-button": {
+								"attributes": {
+									"scale": 0,
+									"actions": [
+										{
+											"type": "Sequence",
+											"actions": [
+												{
+													"type": "ScaleTo",
+													"duration": 0.1,
+													"value": 0
+												},
+												{
+													"type": "ScaleTo",
+													"duration": 0.5,
+													"value": 1,
+													"easing": "BackOut"
+												}
+											]
+										}
+									]
+								}
+							},
+							"daily-button": {
+								"attributes": {
+									"scale": 0,
+									"actions": [
+										{
+											"type": "Sequence",
+											"actions": [
+												{
+													"type": "ScaleTo",
+													"duration": 0.2,
+													"value": 0
+												},
+												{
+													"type": "ScaleTo",
+													"duration": 0.5,
+													"value": 1,
+													"easing": "BackOut"
+												}
+											]
+										}
+									]
+								}
+							},
+							"weekly-button": {
+								"attributes": {
+									"scale": 0,
+									"actions": [
+										{
+											"type": "Sequence",
+											"actions": [
+												{
+													"type": "ScaleTo",
+													"duration": 0.3,
+													"value": 0
+												},
+												{
+													"type": "ScaleTo",
+													"duration": 0.5,
+													"value": 1,
+													"easing": "BackOut"
+												}
+											]
+										}
+									]
+								}
+							},
+							"event-button": {
+								"attributes": {
+									"scale": 0,
+									"actions": [
+										{
+											"type": "Sequence",
+											"actions": [
+												{
+													"type": "ScaleTo",
+													"duration": 0.4,
+													"value": 0
+												},
+												{
+													"type": "ScaleTo",
+													"duration": 0.5,
+													"value": 1,
+													"easing": "BackOut"
+												}
+											]
+										}
+									]
+								}
+							},
+							"gauntlets-button": {
+								"attributes": {
+									"scale": 0,
+									"actions": [
+										{
+											"type": "Sequence",
+											"actions": [
+												{
+													"type": "ScaleTo",
+													"duration": 0.5,
+													"value": 0
+												},
+												{
+													"type": "ScaleTo",
+													"duration": 0.5,
+													"value": 1,
+													"easing": "BackOut"
+												}
+											]
+										}
+									]
+								}
+							},
+							"featured-button": {
+								"attributes": {
+									"scale": 0,
+									"actions": [
+										{
+											"type": "Sequence",
+											"actions": [
+												{
+													"type": "ScaleTo",
+													"duration": 0.2,
+													"value": 0
+												},
+												{
+													"type": "ScaleTo",
+													"duration": 0.5,
+													"value": 1,
+													"easing": "BackOut"
+												}
+											]
+										}
+									]
+								}
+							},
+							"lists-button": {
+								"attributes": {
+									"scale": 0,
+									"actions": [
+										{
+											"type": "Sequence",
+											"actions": [
+												{
+													"type": "ScaleTo",
+													"duration": 0.3,
+													"value": 0
+												},
+												{
+													"type": "ScaleTo",
+													"duration": 0.5,
+													"value": 1,
+													"easing": "BackOut"
+												}
+											]
+										}
+									]
+								}
+							},
+							"paths-button": {
+								"attributes": {
+									"scale": 0,
+									"actions": [
+										{
+											"type": "Sequence",
+											"actions": [
+												{
+													"type": "ScaleTo",
+													"duration": 0.4,
+													"value": 0
+												},
+												{
+													"type": "ScaleTo",
+													"duration": 0.5,
+													"value": 1,
+													"easing": "BackOut"
+												}
+											]
+										}
+									]
+								}
+							},
+							"map-packs-button": {
+								"attributes": {
+									"scale": 0,
+									"actions": [
+										{
+											"type": "Sequence",
+											"actions": [
+												{
+													"type": "ScaleTo",
+													"duration": 0.5,
+													"value": 0
+												},
+												{
+													"type": "ScaleTo",
+													"duration": 0.5,
+													"value": 1,
+													"easing": "BackOut"
+												}
+											]
+										}
+									]
+								}
+							},
+							"search-button": {
+								"attributes": {
+									"scale": 0,
+									"actions": [
+										{
+											"type": "Sequence",
+											"actions": [
+												{
+													"type": "ScaleTo",
+													"duration": 0.6,
+													"value": 0
+												},
+												{
+													"type": "ScaleTo",
+													"duration": 0.5,
+													"value": 1,
+													"easing": "BackOut"
+												}
+											]
+										}
+									]
+								}
+							}
+						}
+					}
+				},
+				"exit-menu": {
+					"children": {
+						"node": {
+							"exit-button": {
+								"attributes": {
+									"opacity": 0,
+									"actions": [
+										{
+											"type": "Sequence",
+											"actions": [
+												{
+													"type": "MoveBy",
+													"duration": 0,
+													"value": {
+														"x": -50,
+														"y": 0
+													}
+												},
+												{
+													"type": "FadeIn",
+													"duration": 1
+												},
+												{
+													"type": "MoveBy",
+													"duration": 1,
+													"value": {
+														"x": 50,
+														"y": 0
+													},
+													"easing": "BackOut"
+												}
+											]
+										}
+									]
+								}
+							}
+						}
+					}
+				},
+				"bottom-right-menu": {
+					"children": {
+						"node": {
+							"treasure-room-button": {
+								"attributes": {
+									"opacity": 0,
+									"actions": [
+										{
+											"type": "Sequence",
+											"actions": [
+												{
+													"type": "MoveBy",
+													"duration": 0,
+													"value": {
+														"x": 0,
+														"y": -50
+													}
+												},
+												{
+													"type": "FadeIn",
+													"duration": 1.4
+												},
+												{
+													"type": "MoveBy",
+													"duration": 0.5,
+													"value": {
+														"x": 0,
+														"y": 50
+													},
+													"easing": "BackOut"
+												}
+											]
+										}
+									]
+								}
+							}
+						}
+					}
+				},
+				"top-right-menu": {
+					"children": {
+						"node": {
+							"vault-button": {
+								"attributes": {
+									"scale": 0,
+									"actions": [
+										{
+											"type": "Sequence",
+											"actions": [
+												{
+													"type": "ScaleTo",
+													"duration": 1.6,
+													"value": 0
+												},
+												{
+													"type": "ScaleTo",
+													"duration": 0.5,
+													"value": 1,
+													"easing": "BackOut"
+												}
+											]
+										}
+									]
+								}
+							}
+						}
+					}
+				},
+				"top-left-corner": {
+					"attributes": {
+						"scale": 0,
+						"actions": [
+							{
+								"type": "Sequence",
+								"actions": [
+									{
+										"type": "ScaleTo",
+										"duration": 0.8,
+										"value": 0
+									},
+									{
+										"type": "ScaleTo",
+										"duration": 0.5,
+										"value": 1,
+										"easing": "BackOut"
+									}
+								]
+							}
+						]
+					}
+				},
+				"bottom-left-corner": {
+					"attributes": {
+						"scale": 0,
+						"actions": [
+							{
+								"type": "Sequence",
+								"actions": [
+									{
+										"type": "ScaleTo",
+										"duration": 1.2,
+										"value": 0
+									},
+									{
+										"type": "ScaleTo",
+										"duration": 0.5,
+										"value": 1,
+										"easing": "BackOut"
+									}
+								]
+							}
+						]
+					}
+				}
+			}
+		}
+	}
+}

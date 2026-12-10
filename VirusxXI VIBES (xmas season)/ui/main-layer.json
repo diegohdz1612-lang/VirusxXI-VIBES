@@ -1,0 +1,1248 @@
+{
+	"after-transition": {
+		"children": {
+			"node": {
+				"levels-list": {
+					"children": {
+						"node": {
+							"level-pages": {
+								"children": {
+									"node": {
+										"level-page-1": {
+											"children": {
+												"node": {
+													"level-menu": {
+														"children": {
+															"node": {
+																"level-button": {
+																	"children": {
+																		"node": {
+																			"white-sprite": {
+																				"children": {
+																					"node": {
+																						"scale-9-sprite": {
+																							"attributes": {
+																								"scale": 0,
+																								"actions": [
+																									{
+																										"type": "ScaleTo",
+																										"duration": 0.5,
+																										"value": 0.9,
+																										"easing": "BackOut"
+																									}
+																								]
+																							},
+																							"children": {
+																								"node": {
+																									"level-name-label": {
+																										"attributes": {
+																											"scale": 0,
+																											"actions": [
+																												{
+																													"type": "Sequence",
+																													"actions": [
+																														{
+																															"type": "ScaleTo",
+																															"duration": 0.5,
+																															"value": 0
+																														},
+																														{
+																															"type": "ScaleTo",
+																															"duration": 0.5,
+																															"value": 0.9,
+																															"easing": "BackOut"
+																														}
+																													]
+																												}
+																											]
+																										}
+																									},
+																									"difficulty-sprite": {
+																										"attributes": {
+																											"scale": 0,
+																											"actions": [
+																												{
+																													"type": "Sequence",
+																													"actions": [
+																														{
+																															"type": "ScaleTo",
+																															"duration": 0.3,
+																															"value": 0
+																														},
+																														{
+																															"type": "ScaleTo",
+																															"duration": 0.5,
+																															"value": 1.2,
+																															"easing": "BackOut"
+																														}
+																													]
+																												}
+																											]
+																										}
+																									},
+																									"stars-label": {
+																										"attributes": {
+																											"scale": 0,
+																											"actions": [
+																												{
+																													"type": "Sequence",
+																													"actions": [
+																														{
+																															"type": "ScaleTo",
+																															"duration": 0.7,
+																															"value": 0
+																														},
+																														{
+																															"type": "ScaleTo",
+																															"duration": 0.5,
+																															"value": 0.6,
+																															"easing": "BackOut"
+																														}
+																													]
+																												}
+																											]
+																										}
+																									},
+																									"stars-icon": {
+																										"attributes": {
+																											"scale": 0,
+																											"actions": [
+																												{
+																													"type": "Sequence",
+																													"actions": [
+																														{
+																															"type": "ScaleTo",
+																															"duration": 0.8,
+																															"value": 0
+																														},
+																														{
+																															"type": "ScaleTo",
+																															"duration": 0.5,
+																															"value": 0.7,
+																															"easing": "BackOut"
+																														}
+																													]
+																												}
+																											]
+																										}
+																									},
+																									"orbs-label": {
+																										"attributes": {
+																											"scale": 0,
+																											"actions": [
+																												{
+																													"type": "Sequence",
+																													"actions": [
+																														{
+																															"type": "ScaleTo",
+																															"duration": 1,
+																															"value": 0
+																														},
+																														{
+																															"type": "ScaleTo",
+																															"duration": 0.5,
+																															"value": 0.4,
+																															"easing": "BackOut"
+																														}
+																													]
+																												}
+																											]
+																										}
+																									},
+																									"orbs-icon": {
+																										"attributes": {
+																											"scale": 0,
+																											"actions": [
+																												{
+																													"type": "Sequence",
+																													"actions": [
+																														{
+																															"type": "ScaleTo",
+																															"duration": 1.1,
+																															"value": 0
+																														},
+																														{
+																															"type": "ScaleTo",
+																															"duration": 0.5,
+																															"value": 0.8,
+																															"easing": "BackOut"
+																														}
+																													]
+																												}
+																											]
+																										}
+																									},
+																									"secret-coin-icon-1": {
+																										"attributes": {
+																											"scale": 0,
+																											"actions": [
+																												{
+																													"type": "Sequence",
+																													"actions": [
+																														{
+																															"type": "ScaleTo",
+																															"duration": 1.3,
+																															"value": 0
+																														},
+																														{
+																															"type": "ScaleTo",
+																															"duration": 0.5,
+																															"value": 1,
+																															"easing": "BackOut"
+																														}
+																													]
+																												}
+																											]
+																										}
+																									},
+																									"secret-coin-icon-2": {
+																										"attributes": {
+																											"scale": 0,
+																											"actions": [
+																												{
+																													"type": "Sequence",
+																													"actions": [
+																														{
+																															"type": "ScaleTo",
+																															"duration": 1.4,
+																															"value": 0
+																														},
+																														{
+																															"type": "ScaleTo",
+																															"duration": 0.5,
+																															"value": 1,
+																															"easing": "BackOut"
+																														}
+																													]
+																												}
+																											]
+																										}
+																									},
+																									"secret-coin-icon-3": {
+																										"attributes": {
+																											"scale": 0,
+																											"actions": [
+																												{
+																													"type": "Sequence",
+																													"actions": [
+																														{
+																															"type": "ScaleTo",
+																															"duration": 1.5,
+																															"value": 0
+																														},
+																														{
+																															"type": "ScaleTo",
+																															"duration": 0.5,
+																															"value": 1,
+																															"easing": "BackOut"
+																														}
+																													]
+																												}
+																											]
+																										}
+																									}
+																								}
+																							}
+																						}
+																					}
+																				}
+																			}
+																		}
+																	}
+																}
+															}
+														}
+													},
+													"normal-mode-label": {
+														"attributes": {
+															"scale": 0,
+															"actions": [
+																{
+																	"type": "Sequence",
+																	"actions": [
+																		{
+																			"type": "ScaleTo",
+																			"duration": 1.7,
+																			"value": 0
+																		},
+																		{
+																			"type": "ScaleTo",
+																			"duration": 0.5,
+																			"value": 0.5,
+																			"easing": "BackOut"
+																		}
+																	]
+																}
+															]
+														}
+													},
+													"normal-progress-label": {
+														"attributes": {
+															"scale": 0,
+															"actions": [
+																{
+																	"type": "Sequence",
+																	"actions": [
+																		{
+																			"type": "ScaleTo",
+																			"duration": 1.8,
+																			"value": 0
+																		},
+																		{
+																			"type": "ScaleTo",
+																			"duration": 0.5,
+																			"value": 0.5,
+																			"easing": "BackOut"
+																		}
+																	]
+																}
+															]
+														}
+													},
+													"normal-progress-bar": {
+														"attributes": {
+															"scale": 0,
+															"actions": [
+																{
+																	"type": "Sequence",
+																	"actions": [
+																		{
+																			"type": "ScaleTo",
+																			"duration": 1.8,
+																			"value": 0
+																		},
+																		{
+																			"type": "ScaleTo",
+																			"duration": 0.5,
+																			"value": 1,
+																			"easing": "BackOut"
+																		}
+																	]
+																}
+															]
+														}
+													},
+													"practice-mode-label": {
+														"attributes": {
+															"scale": 0,
+															"actions": [
+																{
+																	"type": "Sequence",
+																	"actions": [
+																		{
+																			"type": "ScaleTo",
+																			"duration": 2,
+																			"value": 0
+																		},
+																		{
+																			"type": "ScaleTo",
+																			"duration": 0.5,
+																			"value": 0.5,
+																			"easing": "BackOut"
+																		}
+																	]
+																}
+															]
+														}
+													},
+													"practice-progress-label": {
+														"attributes": {
+															"scale": 0,
+															"actions": [
+																{
+																	"type": "Sequence",
+																	"actions": [
+																		{
+																			"type": "ScaleTo",
+																			"duration": 2.1,
+																			"value": 0
+																		},
+																		{
+																			"type": "ScaleTo",
+																			"duration": 0.5,
+																			"value": 0.5,
+																			"easing": "BackOut"
+																		}
+																	]
+																}
+															]
+														}
+													},
+													"practice-progress-bar": {
+														"attributes": {
+															"scale": 0,
+															"actions": [
+																{
+																	"type": "Sequence",
+																	"actions": [
+																		{
+																			"type": "ScaleTo",
+																			"duration": 2.1,
+																			"value": 0
+																		},
+																		{
+																			"type": "ScaleTo",
+																			"duration": 0.5,
+																			"value": 1,
+																			"easing": "BackOut"
+																		}
+																	]
+																}
+															]
+														}
+													}
+												}
+											}
+										}
+									}
+								}
+							},
+							"page-buttons": {
+								"children": {
+									"index": [
+										{
+											"type": "CCSprite",
+											"index": 0,
+											"attributes": {
+												"scale": 0,
+												"actions": [
+													{
+														"type": "Sequence",
+														"actions": [
+															{
+																"type": "ScaleTo",
+																"duration": 0.5,
+																"value": 0
+															},
+															{
+																"type": "ScaleTo",
+																"duration": 0.5,
+																"value": 1,
+																"easing": "BackOut"
+															}
+														]
+													}
+												]
+											}
+										},
+										{
+											"type": "CCSprite",
+											"index": 1,
+											"attributes": {
+												"scale": 0,
+												"actions": [
+													{
+														"type": "Sequence",
+														"actions": [
+															{
+																"type": "ScaleTo",
+																"duration": 0.55,
+																"value": 0
+															},
+															{
+																"type": "ScaleTo",
+																"duration": 0.5,
+																"value": 1,
+																"easing": "BackOut"
+															}
+														]
+													}
+												]
+											}
+										},
+										{
+											"type": "CCSprite",
+											"index": 2,
+											"attributes": {
+												"scale": 0,
+												"actions": [
+													{
+														"type": "Sequence",
+														"actions": [
+															{
+																"type": "ScaleTo",
+																"duration": 0.6,
+																"value": 0
+															},
+															{
+																"type": "ScaleTo",
+																"duration": 0.5,
+																"value": 1,
+																"easing": "BackOut"
+															}
+														]
+													}
+												]
+											}
+										},
+										{
+											"type": "CCSprite",
+											"index": 3,
+											"attributes": {
+												"scale": 0,
+												"actions": [
+													{
+														"type": "Sequence",
+														"actions": [
+															{
+																"type": "ScaleTo",
+																"duration": 0.65,
+																"value": 0
+															},
+															{
+																"type": "ScaleTo",
+																"duration": 0.5,
+																"value": 1,
+																"easing": "BackOut"
+															}
+														]
+													}
+												]
+											}
+										},
+										{
+											"type": "CCSprite",
+											"index": 4,
+											"attributes": {
+												"scale": 0,
+												"actions": [
+													{
+														"type": "Sequence",
+														"actions": [
+															{
+																"type": "ScaleTo",
+																"duration": 0.6,
+																"value": 0
+															},
+															{
+																"type": "ScaleTo",
+																"duration": 0.7,
+																"value": 1,
+																"easing": "BackOut"
+															}
+														]
+													}
+												]
+											}
+										},
+										{
+											"type": "CCSprite",
+											"index": 5,
+											"attributes": {
+												"scale": 0,
+												"actions": [
+													{
+														"type": "Sequence",
+														"actions": [
+															{
+																"type": "ScaleTo",
+																"duration": 0.75,
+																"value": 0
+															},
+															{
+																"type": "ScaleTo",
+																"duration": 0.5,
+																"value": 1,
+																"easing": "BackOut"
+															}
+														]
+													}
+												]
+											}
+										},
+										{
+											"type": "CCSprite",
+											"index": 6,
+											"attributes": {
+												"scale": 0,
+												"actions": [
+													{
+														"type": "Sequence",
+														"actions": [
+															{
+																"type": "ScaleTo",
+																"duration": 0.8,
+																"value": 0
+															},
+															{
+																"type": "ScaleTo",
+																"duration": 0.5,
+																"value": 1,
+																"easing": "BackOut"
+															}
+														]
+													}
+												]
+											}
+										},
+										{
+											"type": "CCSprite",
+											"index": 7,
+											"attributes": {
+												"scale": 0,
+												"actions": [
+													{
+														"type": "Sequence",
+														"actions": [
+															{
+																"type": "ScaleTo",
+																"duration": 0.85,
+																"value": 0
+															},
+															{
+																"type": "ScaleTo",
+																"duration": 0.5,
+																"value": 1,
+																"easing": "BackOut"
+															}
+														]
+													}
+												]
+											}
+										},
+										{
+											"type": "CCSprite",
+											"index": 8,
+											"attributes": {
+												"scale": 0,
+												"actions": [
+													{
+														"type": "Sequence",
+														"actions": [
+															{
+																"type": "ScaleTo",
+																"duration": 0.9,
+																"value": 0
+															},
+															{
+																"type": "ScaleTo",
+																"duration": 0.5,
+																"value": 1,
+																"easing": "BackOut"
+															}
+														]
+													}
+												]
+											}
+										},
+										{
+											"type": "CCSprite",
+											"index": 9,
+											"attributes": {
+												"scale": 0,
+												"actions": [
+													{
+														"type": "Sequence",
+														"actions": [
+															{
+																"type": "ScaleTo",
+																"duration": 0.95,
+																"value": 0
+															},
+															{
+																"type": "ScaleTo",
+																"duration": 0.5,
+																"value": 1,
+																"easing": "BackOut"
+															}
+														]
+													}
+												]
+											}
+										},
+										{
+											"type": "CCSprite",
+											"index": 10,
+											"attributes": {
+												"scale": 0,
+												"actions": [
+													{
+														"type": "Sequence",
+														"actions": [
+															{
+																"type": "ScaleTo",
+																"duration": 1,
+																"value": 0
+															},
+															{
+																"type": "ScaleTo",
+																"duration": 0.5,
+																"value": 1,
+																"easing": "BackOut"
+															}
+														]
+													}
+												]
+											}
+										},
+										{
+											"type": "CCSprite",
+											"index": 11,
+											"attributes": {
+												"scale": 0,
+												"actions": [
+													{
+														"type": "Sequence",
+														"actions": [
+															{
+																"type": "ScaleTo",
+																"duration": 1.05,
+																"value": 0
+															},
+															{
+																"type": "ScaleTo",
+																"duration": 0.5,
+																"value": 1,
+																"easing": "BackOut"
+															}
+														]
+													}
+												]
+											}
+										},
+										{
+											"type": "CCSprite",
+											"index": 12,
+											"attributes": {
+												"scale": 0,
+												"actions": [
+													{
+														"type": "Sequence",
+														"actions": [
+															{
+																"type": "ScaleTo",
+																"duration": 1.1,
+																"value": 0
+															},
+															{
+																"type": "ScaleTo",
+																"duration": 0.5,
+																"value": 1,
+																"easing": "BackOut"
+															}
+														]
+													}
+												]
+											}
+										},
+										{
+											"type": "CCSprite",
+											"index": 13,
+											"attributes": {
+												"scale": 0,
+												"actions": [
+													{
+														"type": "Sequence",
+														"actions": [
+															{
+																"type": "ScaleTo",
+																"duration": 1.15,
+																"value": 0
+															},
+															{
+																"type": "ScaleTo",
+																"duration": 0.5,
+																"value": 1,
+																"easing": "BackOut"
+															}
+														]
+													}
+												]
+											}
+										},
+										{
+											"type": "CCSprite",
+											"index": 14,
+											"attributes": {
+												"scale": 0,
+												"actions": [
+													{
+														"type": "Sequence",
+														"actions": [
+															{
+																"type": "ScaleTo",
+																"duration": 1.2,
+																"value": 0
+															},
+															{
+																"type": "ScaleTo",
+																"duration": 0.5,
+																"value": 1,
+																"easing": "BackOut"
+															}
+														]
+													}
+												]
+											}
+										},
+										{
+											"type": "CCSprite",
+											"index": 15,
+											"attributes": {
+												"scale": 0,
+												"actions": [
+													{
+														"type": "Sequence",
+														"actions": [
+															{
+																"type": "ScaleTo",
+																"duration": 1.25,
+																"value": 0
+															},
+															{
+																"type": "ScaleTo",
+																"duration": 0.5,
+																"value": 1,
+																"easing": "BackOut"
+															}
+														]
+													}
+												]
+											}
+										},
+										{
+											"type": "CCSprite",
+											"index": 16,
+											"attributes": {
+												"scale": 0,
+												"actions": [
+													{
+														"type": "Sequence",
+														"actions": [
+															{
+																"type": "ScaleTo",
+																"duration": 1.3,
+																"value": 0
+															},
+															{
+																"type": "ScaleTo",
+																"duration": 0.5,
+																"value": 1,
+																"easing": "BackOut"
+															}
+														]
+													}
+												]
+											}
+										},
+										{
+											"type": "CCSprite",
+											"index": 17,
+											"attributes": {
+												"scale": 0,
+												"actions": [
+													{
+														"type": "Sequence",
+														"actions": [
+															{
+																"type": "ScaleTo",
+																"duration": 1.35,
+																"value": 0
+															},
+															{
+																"type": "ScaleTo",
+																"duration": 0.5,
+																"value": 1,
+																"easing": "BackOut"
+															}
+														]
+													}
+												]
+											}
+										},
+										{
+											"type": "CCSprite",
+											"index": 18,
+											"attributes": {
+												"scale": 0,
+												"actions": [
+													{
+														"type": "Sequence",
+														"actions": [
+															{
+																"type": "ScaleTo",
+																"duration": 1.4,
+																"value": 0
+															},
+															{
+																"type": "ScaleTo",
+																"duration": 0.5,
+																"value": 1,
+																"easing": "BackOut"
+															}
+														]
+													}
+												]
+											}
+										},
+										{
+											"type": "CCSprite",
+											"index": 19,
+											"attributes": {
+												"scale": 0,
+												"actions": [
+													{
+														"type": "Sequence",
+														"actions": [
+															{
+																"type": "ScaleTo",
+																"duration": 1.45,
+																"value": 0
+															},
+															{
+																"type": "ScaleTo",
+																"duration": 0.5,
+																"value": 1,
+																"easing": "BackOut"
+															}
+														]
+													}
+												]
+											}
+										},
+										{
+											"type": "CCSprite",
+											"index": 20,
+											"attributes": {
+												"scale": 0,
+												"actions": [
+													{
+														"type": "Sequence",
+														"actions": [
+															{
+																"type": "ScaleTo",
+																"duration": 1.5,
+																"value": 0
+															},
+															{
+																"type": "ScaleTo",
+																"duration": 0.5,
+																"value": 1,
+																"easing": "BackOut"
+															}
+														]
+													}
+												]
+											}
+										},
+										{
+											"type": "CCSprite",
+											"index": 21,
+											"attributes": {
+												"scale": 0,
+												"actions": [
+													{
+														"type": "Sequence",
+														"actions": [
+															{
+																"type": "ScaleTo",
+																"duration": 1.55,
+																"value": 0
+															},
+															{
+																"type": "ScaleTo",
+																"duration": 0.5,
+																"value": 1,
+																"easing": "BackOut"
+															}
+														]
+													}
+												]
+											}
+										},
+										{
+											"type": "CCSprite",
+											"index": 22,
+											"attributes": {
+												"scale": 0,
+												"actions": [
+													{
+														"type": "Sequence",
+														"actions": [
+															{
+																"type": "ScaleTo",
+																"duration": 1.6,
+																"value": 0
+															},
+															{
+																"type": "ScaleTo",
+																"duration": 0.5,
+																"value": 1,
+																"easing": "BackOut"
+															}
+														]
+													}
+												]
+											}
+										},
+										{
+											"type": "CCSprite",
+											"index": 23,
+											"attributes": {
+												"scale": 0,
+												"actions": [
+													{
+														"type": "Sequence",
+														"actions": [
+															{
+																"type": "ScaleTo",
+																"duration": 1.65,
+																"value": 0
+															},
+															{
+																"type": "ScaleTo",
+																"duration": 0.5,
+																"value": 1,
+																"easing": "BackOut"
+															}
+														]
+													}
+												]
+											}
+										}
+									]
+								}
+							}
+						}
+					}
+				},
+				"bottom-center-menu": {
+					"children": {
+						"node": {
+							"download-soundtrack-button": {
+								"attributes": {
+									"scale": 0,
+									"actions": [
+										{
+											"type": "Sequence",
+											"actions": [
+												{
+													"type": "ScaleTo",
+													"duration": 2.3,
+													"value": 0
+												},
+												{
+													"type": "ScaleTo",
+													"duration": 0.5,
+													"value": 1,
+													"easing": "BackOut"
+												}
+											]
+										}
+									]
+								}
+							}
+						}
+					}
+				},
+				"back-menu": {
+					"attributes": {
+						"opacity": 0,
+						"actions": [
+							{
+								"type": "Sequence",
+								"actions": [
+									{
+										"type": "MoveBy",
+										"duration": 0,
+										"value": {
+											"x": -50,
+											"y": 0
+										}
+									},
+									{
+										"type": "FadeIn",
+										"duration": 0.5
+									},
+									{
+										"type": "MoveBy",
+										"duration": 0.5,
+										"value": {
+											"x": 50,
+											"y": 0
+										},
+										"easing": "BackOut"
+									}
+								]
+							}
+						]
+					}
+				},
+				"top-bar-sprite": {
+					"attributes": {
+						"scale": 0,
+						"actions": [
+							{
+								"type": "Sequence",
+								"actions": [
+									{
+										"type": "ScaleTo",
+										"duration": 0.3,
+										"value": 0
+									},
+									{
+										"type": "ScaleTo",
+										"duration": 0.5,
+										"value": 1,
+										"easing": "BackOut"
+									}
+								]
+							}
+						]
+					}
+				},
+				"info-menu": {
+					"attributes": {
+						"opacity": 0,
+						"actions": [
+							{
+								"type": "Sequence",
+								"actions": [
+									{
+										"type": "MoveBy",
+										"duration": 0,
+										"value": {
+											"x": 50,
+											"y": 0
+										}
+									},
+									{
+										"type": "FadeIn",
+										"duration": 1.5
+									},
+									{
+										"type": "MoveBy",
+										"duration": 0.5,
+										"value": {
+											"x": -50,
+											"y": 0
+										},
+										"easing": "BackOut"
+									}
+								]
+							}
+						]
+					}
+				},
+				"bottom-left-corner": {
+					"attributes": {
+						"scale": 0,
+						"actions": [
+							{
+								"type": "Sequence",
+								"actions": [
+									{
+										"type": "ScaleTo",
+										"duration": 0.9,
+										"value": 0
+									},
+									{
+										"type": "ScaleTo",
+										"duration": 0.5,
+										"value": 1,
+										"easing": "BackOut"
+									}
+								]
+							}
+						]
+					}
+				},
+				"bottom-right-corner": {
+					"attributes": {
+						"scale": 0,
+						"actions": [
+							{
+								"type": "Sequence",
+								"actions": [
+									{
+										"type": "ScaleTo",
+										"duration": 1.1,
+										"value": 0
+									},
+									{
+										"type": "ScaleTo",
+										"duration": 0.5,
+										"value": 1,
+										"easing": "BackOut"
+									}
+								]
+							}
+						]
+					}
+				},
+				"arrows-menu": {
+					"children": {
+						"node": {
+							"left-button": {
+								"attributes": {
+									"opacity": 0,
+									"actions": [
+										{
+											"type": "Sequence",
+											"actions": [
+												{
+													"type": "MoveBy",
+													"duration": 0,
+													"value": {
+														"x": -50,
+														"y": 0
+													}
+												},
+												{
+													"type": "FadeIn",
+													"duration": 0.7
+												},
+												{
+													"type": "MoveBy",
+													"duration": 0.5,
+													"value": {
+														"x": 50,
+														"y": 0
+													},
+													"easing": "BackOut"
+												}
+											]
+										}
+									]
+								}
+							},
+							"right-button": {
+								"attributes": {
+									"opacity": 0,
+									"actions": [
+										{
+											"type": "Sequence",
+											"actions": [
+												{
+													"type": "MoveBy",
+													"duration": 0,
+													"value": {
+														"x": 50,
+														"y": 0
+													}
+												},
+												{
+													"type": "FadeIn",
+													"duration": 1.3
+												},
+												{
+													"type": "MoveBy",
+													"duration": 0.5,
+													"value": {
+														"x": -50,
+														"y": 0
+													},
+													"easing": "BackOut"
+												}
+											]
+										}
+									]
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

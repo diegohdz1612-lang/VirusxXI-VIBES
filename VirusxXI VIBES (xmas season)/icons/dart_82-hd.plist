@@ -1,0 +1,71 @@
+<?xml version="1.0"?>
+<plist version="1.0">
+    <dict>
+        <key>frames</key>
+        <dict>
+            <key>dart_82_001.png</key>
+            <dict>
+                <key>spriteOffset</key>
+                <string>{-1,0}</string>
+                <key>spriteSize</key>
+                <string>{46,31}</string>
+                <key>spriteSourceSize</key>
+                <string>{50,33}</string>
+                <key>textureRect</key>
+                <string>{{2,41},{46,31}}</string>
+                <key>textureRotated</key>
+                <false />
+            </dict>
+            <key>dart_82_2_001.png</key>
+            <dict>
+                <key>spriteOffset</key>
+                <string>{-6,0}</string>
+                <key>spriteSize</key>
+                <string>{29,12}</string>
+                <key>spriteSourceSize</key>
+                <string>{46,30}</string>
+                <key>textureRect</key>
+                <string>{{52,41},{29,12}}</string>
+                <key>textureRotated</key>
+                <true />
+            </dict>
+            <key>dart_82_extra_001.png</key>
+            <dict>
+                <key>spriteOffset</key>
+                <string>{-5,3}</string>
+                <key>spriteSize</key>
+                <string>{1,1}</string>
+                <key>spriteSourceSize</key>
+                <string>{11,6}</string>
+                <key>textureRect</key>
+                <string>{{56,2},{1,1}}</string>
+                <key>textureRotated</key>
+                <false />
+            </dict>
+            <key>dart_82_glow_001.png</key>
+            <dict>
+                <key>spriteOffset</key>
+                <string>{-1,0}</string>
+                <key>spriteSize</key>
+                <string>{50,35}</string>
+                <key>spriteSourceSize</key>
+                <string>{54,37}</string>
+                <key>textureRect</key>
+                <string>{{2,2},{50,35}}</string>
+                <key>textureRotated</key>
+                <false />
+            </dict>
+        </dict>
+        <key>metadata</key>
+        <dict>
+            <key>format</key>
+            <integer>3</integer>
+            <key>realTextureFileName</key>
+            <string>icons/dart_82-hd.png</string>
+            <key>size</key>
+            <string>{66, 74}</string>
+            <key>textureFileName</key>
+            <string>icons/dart_82-hd.png</string>
+        </dict>
+    </dict>
+</plist>

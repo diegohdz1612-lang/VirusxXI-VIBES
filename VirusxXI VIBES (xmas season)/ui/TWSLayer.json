@@ -1,0 +1,15 @@
+{
+    "children": {
+        "node": {
+            "background": {
+                "attributes": {
+                    "color": {
+                        "r": 22,
+                        "g": 100,
+                        "b": 34
+                    }
+                }
+            }
+        }
+    }
+}

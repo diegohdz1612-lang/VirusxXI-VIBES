@@ -1,0 +1,3124 @@
+{
+  "children": {
+    "node": {
+      "main-menu-bg": {
+        "attributes": {
+          "z-order": -2
+        }
+      },
+      "profile-menu": {
+        "children": {
+          "node": {
+            "profile-button": {
+              "children": {
+                "new": [
+                  {
+                    "type": "CCSprite",
+                    "id": "profile-fire",
+                    "attributes": {
+                      "sprite": "EXTRA VRS/ProfileFire.png",
+                      "z-order": -1,
+                      "anchor-point": {
+                        "x": 0.4987,
+                        "y": 0.5488
+                      },
+                      "scale": {
+                        "fit": {
+                          "relative": "size",
+                          "size": {
+                            "width": 147,
+                            "height": 186
+                          }
+                        }
+                      },
+                      "position": {
+                        "anchor": "center",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "new": [
+      {
+        "type": "CCSprite",
+        "id": "vrs-vibes-bg",
+        "attributes": {
+          "sprite": "EXTRA VRS/VRSvibesBG.png",
+          "z-order": -1,
+          "anchor-point": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "scale": {
+            "fit": {
+              "relative": "screen",
+              "mode": "fill"
+            }
+          },
+          "position": {
+            "anchor": "center",
+            "x": 0,
+            "y": 0
+          }
+        }
+      },
+      {
+        "type": "CCNode",
+        "id": "virus-art-holder",
+        "attributes": {
+          "ignore-anchor-pos": false,
+          "anchor-point": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "content-size": {
+            "width": 60,
+            "height": 60
+          },
+          "z-order": 100,
+          "scale": 1,
+          "position": {
+            "anchor": "center-right",
+            "x": -39.5,
+            "y": 25
+          },
+          "actions": [
+            {
+              "type": "Sequence",
+              "repeat": true,
+              "actions": [
+                {
+                  "type": "ScaleTo",
+                  "duration": 0.8,
+                  "value": 1.08,
+                  "easing": "SineInOut"
+                },
+                {
+                  "type": "ScaleTo",
+                  "duration": 0.8,
+                  "value": 1,
+                  "easing": "SineInOut"
+                }
+              ]
+            }
+          ]
+        },
+        "children": {
+          "new": [
+            {
+              "type": "CCMenu",
+              "id": "virus-art-menu",
+              "attributes": {
+                "ignore-anchor-pos": false,
+                "anchor-point": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "content-size": {
+                  "width": 60,
+                  "height": 60
+                },
+                "z-order": 1,
+                "position": {
+                  "anchor": "center",
+                  "x": 0,
+                  "y": 0
+                },
+                "cascade-opacity": true,
+                "actions": [
+                  {
+                    "type": "Sequence",
+                    "actions": [
+                      {
+                        "type": "MoveBy",
+                        "duration": 0,
+                        "value": {
+                          "x": 70,
+                          "y": 0
+                        }
+                      },
+                      {
+                        "type": "FadeOut",
+                        "duration": 0
+                      },
+                      {
+                        "type": "FadeIn",
+                        "duration": 1.8
+                      },
+                      {
+                        "type": "MoveBy",
+                        "duration": 1,
+                        "value": {
+                          "x": -70,
+                          "y": 0
+                        },
+                        "easing": "BackOut"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "children": {
+                "new": [
+                  {
+                    "type": "CCSprite",
+                    "id": "virus-art-shine",
+                    "attributes": {
+                      "sprite": "EXTRA VRS/shineVRS.png",
+                      "z-order": 0,
+                      "cascade-opacity": true,
+                      "scale": {
+                        "fit": {
+                          "relative": "size",
+                          "size": {
+                            "width": 110,
+                            "height": 110
+                          }
+                        }
+                      },
+                      "position": {
+                        "anchor": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "actions": [
+                        {
+                          "type": "RotateBy",
+                          "value": 360,
+                          "duration": 10,
+                          "repeat": true
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "type": "CCMenuItemSpriteExtra",
+                    "id": "virus-art-button",
+                    "attributes": {
+                      "sprite": "EXTRA VRS/VRS_button.png",
+                      "scale": 1,
+                      "position": {
+                        "anchor": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "cascade-opacity": true,
+                      "z-order": 1
+                    },
+                    "event": {
+                      "on-activate": {
+                        "children": {
+                          "new": [
+                            {
+                              "type": "Popup",
+                              "id": "virus-art-popup",
+                              "attributes": {
+                                "sprite": "GJ_square02.png",
+                                "popup-size": {
+                                  "width": 378,
+                                  "height": 212
+                                },
+                                "show": true
+                              },
+                              "children": {
+                                "new": [
+                                  {
+                                    "type": "CCLayerColor",
+                                    "id": "virus-art-box",
+                                    "attributes": {
+                                      "ignore-anchor-pos": false,
+                                      "anchor-point": {
+                                        "x": 0.5,
+                                        "y": 0.5
+                                      },
+                                      "content-size": {
+                                        "width": 338,
+                                        "height": 172
+                                      },
+                                      "color": {
+                                        "r": 0,
+                                        "g": 0,
+                                        "b": 0
+                                      },
+                                      "opacity": 110,
+                                      "z-order": 1,
+                                      "position": {
+                                        "anchor": "center",
+                                        "x": 0,
+                                        "y": 0
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "type": "CCNode",
+                                    "id": "virus-pages",
+                                    "attributes": {
+                                      "ignore-anchor-pos": false,
+                                      "anchor-point": {
+                                        "x": 0.5,
+                                        "y": 0.5
+                                      },
+                                      "content-size": {
+                                        "width": 338,
+                                        "height": 172
+                                      },
+                                      "z-order": 10,
+                                      "position": {
+                                        "anchor": "center",
+                                        "x": 0,
+                                        "y": 0
+                                      }
+                                    },
+                                    "children": {
+                                      "new": [
+                                        {
+                                          "type": "CCNode",
+                                          "id": "virus-page-1",
+                                          "attributes": {
+                                            "ignore-anchor-pos": false,
+                                            "anchor-point": {
+                                              "x": 0.5,
+                                              "y": 0.5
+                                            },
+                                            "content-size": {
+                                              "width": 338,
+                                              "height": 172
+                                            },
+                                            "z-order": 1,
+                                            "position": {
+                                              "anchor": "center",
+                                              "x": 0,
+                                              "y": 0
+                                            }
+                                          },
+                                          "children": {
+                                            "new": [
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-date",
+                                                "attributes": {
+                                                  "text": "December 1, 2026",
+                                                  "font": "goldFont.fnt",
+                                                  "scale": 0.38,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -2.0,
+                                                    "y": 71.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-art-title",
+                                                "attributes": {
+                                                  "text": "VirusxXITOS ART",
+                                                  "font": "bigFont.fnt",
+                                                  "scale": 0.4,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -2.0,
+                                                    "y": 57.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-2-0",
+                                                "attributes": {
+                                                  "text": "I",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -2.0,
+                                                    "y": 43.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-2-1",
+                                                "attributes": {
+                                                  "text": "want",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 4.0,
+                                                    "y": 43.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-2-2",
+                                                "attributes": {
+                                                  "text": "to",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 25.8,
+                                                    "y": 43.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-2-3",
+                                                "attributes": {
+                                                  "text": "wish",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 36.7,
+                                                    "y": 43.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-2-4",
+                                                "attributes": {
+                                                  "text": "a",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 57.6,
+                                                    "y": 43.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-2-5",
+                                                "attributes": {
+                                                  "text": "happy",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 66.1,
+                                                    "y": 43.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-2-6",
+                                                "attributes": {
+                                                  "text": "holiday",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 93.2,
+                                                    "y": 43.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-2-7",
+                                                "attributes": {
+                                                  "text": "season",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 124.3,
+                                                    "y": 43.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-2-8",
+                                                "attributes": {
+                                                  "text": "to",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 155.8,
+                                                    "y": 43.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-3-0",
+                                                "attributes": {
+                                                  "text": "all",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -2.0,
+                                                    "y": 29.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-3-1",
+                                                "attributes": {
+                                                  "text": "the",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 9.2,
+                                                    "y": 29.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-3-2",
+                                                "attributes": {
+                                                  "text": "\"VirusxXITOS\"",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 23.9,
+                                                    "y": 29.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-3-3",
+                                                "attributes": {
+                                                  "text": "and",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 82.2,
+                                                    "y": 29.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-3-4",
+                                                "attributes": {
+                                                  "text": "to",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 99.2,
+                                                    "y": 29.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-3-5",
+                                                "attributes": {
+                                                  "text": "everyone",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 109.0,
+                                                    "y": 29.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-3-6",
+                                                "attributes": {
+                                                  "text": "who",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 147.2,
+                                                    "y": 29.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-4-0",
+                                                "attributes": {
+                                                  "text": "uses",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -2.0,
+                                                    "y": 15.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-4-1",
+                                                "attributes": {
+                                                  "text": "this",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 18.7,
+                                                    "y": 15.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-4-2",
+                                                "attributes": {
+                                                  "text": "texture",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 34.6,
+                                                    "y": 15.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-4-3",
+                                                "attributes": {
+                                                  "text": "pack.",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 63.4,
+                                                    "y": 15.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-6-0",
+                                                "attributes": {
+                                                  "text": "I",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -2.0,
+                                                    "y": -13.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-6-1",
+                                                "attributes": {
+                                                  "text": "hope",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 6.5,
+                                                    "y": -13.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-6-2",
+                                                "attributes": {
+                                                  "text": "you're",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 31.9,
+                                                    "y": -13.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-6-3",
+                                                "attributes": {
+                                                  "text": "all",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 61.2,
+                                                    "y": -13.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-6-4",
+                                                "attributes": {
+                                                  "text": "having",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 75.9,
+                                                    "y": -13.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-6-5",
+                                                "attributes": {
+                                                  "text": "a",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 107.5,
+                                                    "y": -13.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-6-6",
+                                                "attributes": {
+                                                  "text": "great",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 118.4,
+                                                    "y": -13.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-6-7",
+                                                "attributes": {
+                                                  "text": "time,",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 144.2,
+                                                    "y": -13.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-7-0",
+                                                "attributes": {
+                                                  "text": "VirusxXITOS",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -2.0,
+                                                    "y": -27.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-7-1",
+                                                "attributes": {
+                                                  "text": "<3",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 50.1,
+                                                    "y": -27.0
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-txt-9-0",
+                                                "attributes": {
+                                                  "text": "-VRS",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.62,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -2.0,
+                                                    "y": -55.0
+                                                  },
+                                                  "color": {
+                                                    "r": 0,
+                                                    "g": 255,
+                                                    "b": 72
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCSprite",
+                                                "id": "virus-art-image",
+                                                "attributes": {
+                                                  "sprite": "EXTRA VRS/VirusxXITOS_ART.png",
+                                                  "z-order": 10,
+                                                  "scale": {
+                                                    "fit": {
+                                                      "relative": "size",
+                                                      "size": {
+                                                        "width": 156,
+                                                        "height": 156
+                                                      }
+                                                    }
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -86,
+                                                    "y": -2
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCMenu",
+                                                "id": "virus-nav-right",
+                                                "attributes": {
+                                                  "ignore-anchor-pos": false,
+                                                  "anchor-point": {
+                                                    "x": 0.5,
+                                                    "y": 0.5
+                                                  },
+                                                  "content-size": {
+                                                    "width": 338,
+                                                    "height": 172
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 0,
+                                                    "y": 0
+                                                  },
+                                                  "z-order": 20
+                                                },
+                                                "children": {
+                                                  "new": [
+                                                    {
+                                                      "type": "CCMenuItemSpriteExtra",
+                                                      "id": "virus-nav-right-button",
+                                                      "attributes": {
+                                                        "sprite": "EXTRA VRS/right_button.png",
+                                                        "scale": {
+                                                          "fit": {
+                                                            "relative": "size",
+                                                            "size": {
+                                                              "width": 37.5,
+                                                              "height": 37.5
+                                                            }
+                                                          }
+                                                        },
+                                                        "position": {
+                                                          "anchor": "center",
+                                                          "x": 193.5,
+                                                          "y": 0
+                                                        },
+                                                        "z-order": 1
+                                                      },
+                                                      "event": {
+                                                        "on-activate": {
+                                                          "parent": {
+                                                            "parent": {
+                                                              "parent": {
+                                                                "children": {
+                                                                  "index": [
+                                                                    {
+                                                                      "index": 0,
+                                                                      "attributes": {
+                                                                        "visible": false
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "index": 1,
+                                                                      "attributes": {
+                                                                        "visible": true
+                                                                      }
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              }
+                                            ]
+                                          }
+                                        },
+                                        {
+                                          "type": "CCNode",
+                                          "id": "virus-page-v5",
+                                          "attributes": {
+                                            "ignore-anchor-pos": false,
+                                            "anchor-point": {
+                                              "x": 0.5,
+                                              "y": 0.5
+                                            },
+                                            "content-size": {
+                                              "width": 338,
+                                              "height": 172
+                                            },
+                                            "z-order": 2,
+                                            "position": {
+                                              "anchor": "center",
+                                              "x": 0,
+                                              "y": 0
+                                            },
+                                            "visible": false
+                                          },
+                                          "children": {
+                                            "new": [
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "v5-date",
+                                                "attributes": {
+                                                  "text": "December 10, 2026",
+                                                  "font": "goldFont.fnt",
+                                                  "scale": 0.38,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0.0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -164.7,
+                                                    "y": 77.4
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "v5-title",
+                                                "attributes": {
+                                                  "text": "VirusxXI VIBES (Christmas season) it's here!!!",
+                                                  "font": "bigFont.fnt",
+                                                  "scale": 0.4,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0.5,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -1.5,
+                                                    "y": 62.6
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "v5-intro",
+                                                "attributes": {
+                                                  "text": "Version 5.0 is here and here's everything that's new:",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.75,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0.0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -163.2,
+                                                    "y": 44.4
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "v5-bullet-1",
+                                                "attributes": {
+                                                  "text": "- Redesign of the difficulty faces (including those from the \"more difficulties\" mod)",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.55,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0.0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -167.1,
+                                                    "y": 27.9
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "v5-bullet-2",
+                                                "attributes": {
+                                                  "text": "- New seasonal (Christmas) loading screen",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.55,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0.0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -167.1,
+                                                    "y": 9.1
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "v5-bullet-3",
+                                                "attributes": {
+                                                  "text": "- Redesign of the editor interface",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.55,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0.0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -167.1,
+                                                    "y": -9.7
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "v5-bullet-4",
+                                                "attributes": {
+                                                  "text": "- New \"EXTRA\" section for news (exclusive to my community)",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.55,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0.0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -167.1,
+                                                    "y": -28.5
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "v5-bullet-5",
+                                                "attributes": {
+                                                  "text": "- Redesign of chests and keys",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.55,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0.0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -167.1,
+                                                    "y": -47.6
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "v5-bullet-6",
+                                                "attributes": {
+                                                  "text": "- Added all missing textures from version 2.2091",
+                                                  "font": "chatFont.fnt",
+                                                  "scale": 0.55,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0.0,
+                                                    "y": 0.5
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -167.1,
+                                                    "y": -66.5
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCSprite",
+                                                "id": "v5-logo",
+                                                "attributes": {
+                                                  "sprite": "EXTRA VRS/VRSvibes_logo.png",
+                                                  "z-order": 10,
+                                                  "scale": {
+                                                    "fit": {
+                                                      "relative": "size",
+                                                      "size": {
+                                                        "width": 156,
+                                                        "height": 156
+                                                      }
+                                                    }
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 114.7,
+                                                    "y": -30.9
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCMenu",
+                                                "id": "v5-nav-left",
+                                                "attributes": {
+                                                  "ignore-anchor-pos": false,
+                                                  "anchor-point": {
+                                                    "x": 0.5,
+                                                    "y": 0.5
+                                                  },
+                                                  "content-size": {
+                                                    "width": 338,
+                                                    "height": 172
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 0,
+                                                    "y": 0
+                                                  },
+                                                  "z-order": 20
+                                                },
+                                                "children": {
+                                                  "new": [
+                                                    {
+                                                      "type": "CCMenuItemSpriteExtra",
+                                                      "id": "v5-nav-left-button",
+                                                      "attributes": {
+                                                        "sprite": "EXTRA VRS/left_button.png",
+                                                        "scale": {
+                                                          "fit": {
+                                                            "relative": "size",
+                                                            "size": {
+                                                              "width": 37.5,
+                                                              "height": 37.5
+                                                            }
+                                                          }
+                                                        },
+                                                        "position": {
+                                                          "anchor": "center",
+                                                          "x": -193.5,
+                                                          "y": 0
+                                                        },
+                                                        "z-order": 1
+                                                      },
+                                                      "event": {
+                                                        "on-activate": {
+                                                          "parent": {
+                                                            "parent": {
+                                                              "parent": {
+                                                                "children": {
+                                                                  "index": [
+                                                                    {
+                                                                      "index": 1,
+                                                                      "attributes": {
+                                                                        "visible": false
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "index": 0,
+                                                                      "attributes": {
+                                                                        "visible": true
+                                                                      }
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              },
+                                              {
+                                                "type": "CCMenu",
+                                                "id": "v5-nav-right",
+                                                "attributes": {
+                                                  "ignore-anchor-pos": false,
+                                                  "anchor-point": {
+                                                    "x": 0.5,
+                                                    "y": 0.5
+                                                  },
+                                                  "content-size": {
+                                                    "width": 338,
+                                                    "height": 172
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 0,
+                                                    "y": 0
+                                                  },
+                                                  "z-order": 20
+                                                },
+                                                "children": {
+                                                  "new": [
+                                                    {
+                                                      "type": "CCMenuItemSpriteExtra",
+                                                      "id": "v5-nav-right-button",
+                                                      "attributes": {
+                                                        "sprite": "EXTRA VRS/right_button.png",
+                                                        "scale": {
+                                                          "fit": {
+                                                            "relative": "size",
+                                                            "size": {
+                                                              "width": 37.5,
+                                                              "height": 37.5
+                                                            }
+                                                          }
+                                                        },
+                                                        "position": {
+                                                          "anchor": "center",
+                                                          "x": 193.5,
+                                                          "y": 0
+                                                        },
+                                                        "z-order": 1
+                                                      },
+                                                      "event": {
+                                                        "on-activate": {
+                                                          "parent": {
+                                                            "parent": {
+                                                              "parent": {
+                                                                "children": {
+                                                                  "index": [
+                                                                    {
+                                                                      "index": 1,
+                                                                      "attributes": {
+                                                                        "visible": false
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "index": 2,
+                                                                      "attributes": {
+                                                                        "visible": true
+                                                                      }
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              }
+                                            ]
+                                          }
+                                        },
+                                        {
+                                          "type": "CCNode",
+                                          "id": "virus-page-2",
+                                          "attributes": {
+                                            "ignore-anchor-pos": false,
+                                            "anchor-point": {
+                                              "x": 0.5,
+                                              "y": 0.5
+                                            },
+                                            "content-size": {
+                                              "width": 338,
+                                              "height": 172
+                                            },
+                                            "z-order": 3,
+                                            "position": {
+                                              "anchor": "center",
+                                              "x": 0,
+                                              "y": 0
+                                            },
+                                            "visible": false
+                                          },
+                                          "children": {
+                                            "new": [
+                                              {
+                                                "type": "CCNode",
+                                                "id": "virus-shadow-holder",
+                                                "attributes": {
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -132,
+                                                    "y": 38.5
+                                                  },
+                                                  "z-order": 1,
+                                                  "scale": {
+                                                    "x": 1.09,
+                                                    "y": 1.09
+                                                  },
+                                                  "actions": [
+                                                    {
+                                                      "type": "Sequence",
+                                                      "repeat": true,
+                                                      "actions": [
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 1.7,
+                                                          "value": {
+                                                            "x": 0.9,
+                                                            "y": 0.9
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 0.37,
+                                                          "value": {
+                                                            "x": 0.9,
+                                                            "y": 0.9
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 1.7,
+                                                          "value": {
+                                                            "x": 1.09,
+                                                            "y": 1.09
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 0.37,
+                                                          "value": {
+                                                            "x": 1.09,
+                                                            "y": 1.09
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                },
+                                                "children": {
+                                                  "new": [
+                                                    {
+                                                      "type": "CCSprite",
+                                                      "id": "virus-shadow",
+                                                      "attributes": {
+                                                        "sprite": "EXTRA VRS/icons-shadow.png",
+                                                        "scale": {
+                                                          "fit": {
+                                                            "relative": "size",
+                                                            "size": {
+                                                              "width": 64.5,
+                                                              "height": 38.7
+                                                            }
+                                                          }
+                                                        },
+                                                        "position": {
+                                                          "anchor": "bottom-left",
+                                                          "x": 0,
+                                                          "y": 0
+                                                        }
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              },
+                                              {
+                                                "type": "CCNode",
+                                                "id": "virus-icon-holder",
+                                                "attributes": {
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -132,
+                                                    "y": 35.5
+                                                  },
+                                                  "z-order": 2,
+                                                  "scale": {
+                                                    "x": 1.04,
+                                                    "y": 0.955
+                                                  },
+                                                  "actions": [
+                                                    {
+                                                      "type": "Sequence",
+                                                      "repeat": true,
+                                                      "actions": [
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 1.7,
+                                                          "value": {
+                                                            "x": 0.965,
+                                                            "y": 1.05
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 0.37,
+                                                          "value": {
+                                                            "x": 0.965,
+                                                            "y": 1.05
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 1.7,
+                                                          "value": {
+                                                            "x": 1.04,
+                                                            "y": 0.955
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 0.37,
+                                                          "value": {
+                                                            "x": 1.04,
+                                                            "y": 0.955
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                },
+                                                "children": {
+                                                  "new": [
+                                                    {
+                                                      "type": "CCSprite",
+                                                      "id": "virus-icon",
+                                                      "attributes": {
+                                                        "sprite": "EXTRA VRS/VirusxXI_icon.png",
+                                                        "scale": {
+                                                          "fit": {
+                                                            "relative": "size",
+                                                            "size": {
+                                                              "width": 54.5,
+                                                              "height": 54.5
+                                                            }
+                                                          }
+                                                        },
+                                                        "position": {
+                                                          "anchor": "bottom-left",
+                                                          "x": 0.0,
+                                                          "y": 18.53
+                                                        }
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-made-by",
+                                                "attributes": {
+                                                  "text": "Pack made by:",
+                                                  "font": "bigFont.fnt",
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -66.4,
+                                                    "y": 70
+                                                  },
+                                                  "scale": 0.23,
+                                                  "z-order": 10
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-author",
+                                                "attributes": {
+                                                  "text": "VirusxXI",
+                                                  "font": "goldFont.fnt",
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -66.4,
+                                                    "y": 53.5
+                                                  },
+                                                  "scale": 0.594,
+                                                  "z-order": 10
+                                                }
+                                              },
+                                              {
+                                                "type": "CCMenu",
+                                                "id": "social-tiktok-menu",
+                                                "attributes": {
+                                                  "ignore-anchor-pos": false,
+                                                  "anchor-point": {
+                                                    "x": 0.5,
+                                                    "y": 0.5
+                                                  },
+                                                  "content-size": {
+                                                    "width": 16.47,
+                                                    "height": 16.47
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -20.7,
+                                                    "y": 68.0
+                                                  },
+                                                  "z-order": 3
+                                                },
+                                                "children": {
+                                                  "new": [
+                                                    {
+                                                      "type": "CCMenuItemSpriteExtra",
+                                                      "id": "social-tiktok-button",
+                                                      "attributes": {
+                                                        "sprite": "EXTRA VRS/Tiktokicon.png",
+                                                        "scale": {
+                                                          "fit": {
+                                                            "relative": "size",
+                                                            "size": {
+                                                              "width": 16.47,
+                                                              "height": 16.47
+                                                            }
+                                                          }
+                                                        },
+                                                        "position": {
+                                                          "anchor": "center",
+                                                          "x": 0,
+                                                          "y": 0
+                                                        },
+                                                        "z-order": 1
+                                                      },
+                                                      "event": {
+                                                        "on-activate": {
+                                                          "attributes": {
+                                                            "link": "https://www.tiktok.com/@virusxxi__gd"
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "social-tiktok-label",
+                                                "attributes": {
+                                                  "text": "TikTok",
+                                                  "font": "bigFont.fnt",
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -7.8,
+                                                    "y": 68.0
+                                                  },
+                                                  "scale": 0.32,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCMenu",
+                                                "id": "social-youtube-menu",
+                                                "attributes": {
+                                                  "ignore-anchor-pos": false,
+                                                  "anchor-point": {
+                                                    "x": 0.5,
+                                                    "y": 0.5
+                                                  },
+                                                  "content-size": {
+                                                    "width": 16.47,
+                                                    "height": 16.47
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -20.7,
+                                                    "y": 43.4
+                                                  },
+                                                  "z-order": 3
+                                                },
+                                                "children": {
+                                                  "new": [
+                                                    {
+                                                      "type": "CCMenuItemSpriteExtra",
+                                                      "id": "social-youtube-button",
+                                                      "attributes": {
+                                                        "sprite": "EXTRA VRS/YTicon.png",
+                                                        "scale": {
+                                                          "fit": {
+                                                            "relative": "size",
+                                                            "size": {
+                                                              "width": 16.47,
+                                                              "height": 16.47
+                                                            }
+                                                          }
+                                                        },
+                                                        "position": {
+                                                          "anchor": "center",
+                                                          "x": 0,
+                                                          "y": 0
+                                                        },
+                                                        "z-order": 1
+                                                      },
+                                                      "event": {
+                                                        "on-activate": {
+                                                          "attributes": {
+                                                            "link": "https://youtube.com/@virusxxigd?si=CWSGrCe3Lcex70m2"
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "social-youtube-label",
+                                                "attributes": {
+                                                  "text": "YouTube",
+                                                  "font": "bigFont.fnt",
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -7.8,
+                                                    "y": 43.4
+                                                  },
+                                                  "scale": 0.32,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCMenu",
+                                                "id": "social-discord-menu",
+                                                "attributes": {
+                                                  "ignore-anchor-pos": false,
+                                                  "anchor-point": {
+                                                    "x": 0.5,
+                                                    "y": 0.5
+                                                  },
+                                                  "content-size": {
+                                                    "width": 16.47,
+                                                    "height": 16.47
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 57.8,
+                                                    "y": 68.0
+                                                  },
+                                                  "z-order": 3
+                                                },
+                                                "children": {
+                                                  "new": [
+                                                    {
+                                                      "type": "CCMenuItemSpriteExtra",
+                                                      "id": "social-discord-button",
+                                                      "attributes": {
+                                                        "sprite": "EXTRA VRS/Discordicon.png",
+                                                        "scale": {
+                                                          "fit": {
+                                                            "relative": "size",
+                                                            "size": {
+                                                              "width": 16.47,
+                                                              "height": 16.47
+                                                            }
+                                                          }
+                                                        },
+                                                        "position": {
+                                                          "anchor": "center",
+                                                          "x": 0,
+                                                          "y": 0
+                                                        },
+                                                        "z-order": 1
+                                                      },
+                                                      "event": {
+                                                        "on-activate": {
+                                                          "attributes": {
+                                                            "link": "https://discord.gg/Yt9unnqP6P"
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "social-discord-label",
+                                                "attributes": {
+                                                  "text": "Discord (Server)",
+                                                  "font": "bigFont.fnt",
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 70.7,
+                                                    "y": 68.0
+                                                  },
+                                                  "scale": 0.32,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCMenu",
+                                                "id": "social-x-menu",
+                                                "attributes": {
+                                                  "ignore-anchor-pos": false,
+                                                  "anchor-point": {
+                                                    "x": 0.5,
+                                                    "y": 0.5
+                                                  },
+                                                  "content-size": {
+                                                    "width": 16.47,
+                                                    "height": 16.47
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 57.8,
+                                                    "y": 43.4
+                                                  },
+                                                  "z-order": 3
+                                                },
+                                                "children": {
+                                                  "new": [
+                                                    {
+                                                      "type": "CCMenuItemSpriteExtra",
+                                                      "id": "social-x-button",
+                                                      "attributes": {
+                                                        "sprite": "EXTRA VRS/Xicon.png",
+                                                        "scale": {
+                                                          "fit": {
+                                                            "relative": "size",
+                                                            "size": {
+                                                              "width": 16.47,
+                                                              "height": 16.47
+                                                            }
+                                                          }
+                                                        },
+                                                        "position": {
+                                                          "anchor": "center",
+                                                          "x": 0,
+                                                          "y": 0
+                                                        },
+                                                        "z-order": 1
+                                                      },
+                                                      "event": {
+                                                        "on-activate": {
+                                                          "attributes": {
+                                                            "link": "https://x.com/VirusxXI__GD"
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "social-x-label",
+                                                "attributes": {
+                                                  "text": "X (Twitter)",
+                                                  "font": "bigFont.fnt",
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 70.7,
+                                                    "y": 43.4
+                                                  },
+                                                  "scale": 0.32,
+                                                  "z-order": 10,
+                                                  "anchor-point": {
+                                                    "x": 0,
+                                                    "y": 0.5
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "virus-thanks-title",
+                                                "attributes": {
+                                                  "text": "Special Thanks",
+                                                  "font": "bigFont.fnt",
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 0,
+                                                    "y": 4.7
+                                                  },
+                                                  "scale": 0.55,
+                                                  "z-order": 10
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "thanks-diegolb-name",
+                                                "attributes": {
+                                                  "text": "DiegoLB",
+                                                  "font": "bigFont.fnt",
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -126,
+                                                    "y": -18.75
+                                                  },
+                                                  "scale": 0.33,
+                                                  "z-order": 10
+                                                }
+                                              },
+                                              {
+                                                "type": "CCNode",
+                                                "id": "thanks-diegolb-shadow-holder",
+                                                "attributes": {
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -126,
+                                                    "y": -65.0
+                                                  },
+                                                  "z-order": 1,
+                                                  "scale": {
+                                                    "x": 0.9,
+                                                    "y": 0.9
+                                                  },
+                                                  "actions": [
+                                                    {
+                                                      "type": "Sequence",
+                                                      "repeat": true,
+                                                      "actions": [
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 1.6,
+                                                          "value": {
+                                                            "x": 1.09,
+                                                            "y": 1.09
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 0.35,
+                                                          "value": {
+                                                            "x": 1.09,
+                                                            "y": 1.09
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 1.6,
+                                                          "value": {
+                                                            "x": 0.9,
+                                                            "y": 0.9
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 0.35,
+                                                          "value": {
+                                                            "x": 0.9,
+                                                            "y": 0.9
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                },
+                                                "children": {
+                                                  "new": [
+                                                    {
+                                                      "type": "CCSprite",
+                                                      "id": "thanks-diegolb-shadow",
+                                                      "attributes": {
+                                                        "sprite": "EXTRA VRS/icons-shadow.png",
+                                                        "scale": {
+                                                          "fit": {
+                                                            "relative": "size",
+                                                            "size": {
+                                                              "width": 64.5,
+                                                              "height": 38.7
+                                                            }
+                                                          }
+                                                        },
+                                                        "position": {
+                                                          "anchor": "bottom-left",
+                                                          "x": 0,
+                                                          "y": 0
+                                                        }
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              },
+                                              {
+                                                "type": "CCNode",
+                                                "id": "thanks-diegolb-icon-holder",
+                                                "attributes": {
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -126,
+                                                    "y": -66.0
+                                                  },
+                                                  "z-order": 2,
+                                                  "scale": {
+                                                    "x": 0.965,
+                                                    "y": 1.05
+                                                  },
+                                                  "actions": [
+                                                    {
+                                                      "type": "Sequence",
+                                                      "repeat": true,
+                                                      "actions": [
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 1.6,
+                                                          "value": {
+                                                            "x": 1.04,
+                                                            "y": 0.955
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 0.35,
+                                                          "value": {
+                                                            "x": 1.04,
+                                                            "y": 0.955
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 1.6,
+                                                          "value": {
+                                                            "x": 0.965,
+                                                            "y": 1.05
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 0.35,
+                                                          "value": {
+                                                            "x": 0.965,
+                                                            "y": 1.05
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                },
+                                                "children": {
+                                                  "new": [
+                                                    {
+                                                      "type": "CCSprite",
+                                                      "id": "thanks-diegolb-icon",
+                                                      "attributes": {
+                                                        "sprite": "EXTRA VRS/diegolb_icon.png",
+                                                        "scale": {
+                                                          "fit": {
+                                                            "relative": "size",
+                                                            "size": {
+                                                              "width": 50.3,
+                                                              "height": 50.3
+                                                            }
+                                                          }
+                                                        },
+                                                        "position": {
+                                                          "anchor": "bottom-left",
+                                                          "x": 1.21,
+                                                          "y": 17.3
+                                                        }
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "thanks-goldyfach3ro-name",
+                                                "attributes": {
+                                                  "text": "GoldyFach3ro",
+                                                  "font": "bigFont.fnt",
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -42,
+                                                    "y": -18.75
+                                                  },
+                                                  "scale": 0.33,
+                                                  "z-order": 10
+                                                }
+                                              },
+                                              {
+                                                "type": "CCNode",
+                                                "id": "thanks-goldyfach3ro-shadow-holder",
+                                                "attributes": {
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -42,
+                                                    "y": -65.0
+                                                  },
+                                                  "z-order": 1,
+                                                  "scale": {
+                                                    "x": 1.09,
+                                                    "y": 1.09
+                                                  },
+                                                  "actions": [
+                                                    {
+                                                      "type": "Sequence",
+                                                      "repeat": true,
+                                                      "actions": [
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 1.75,
+                                                          "value": {
+                                                            "x": 0.9,
+                                                            "y": 0.9
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 0.39,
+                                                          "value": {
+                                                            "x": 0.9,
+                                                            "y": 0.9
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 1.75,
+                                                          "value": {
+                                                            "x": 1.09,
+                                                            "y": 1.09
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 0.39,
+                                                          "value": {
+                                                            "x": 1.09,
+                                                            "y": 1.09
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                },
+                                                "children": {
+                                                  "new": [
+                                                    {
+                                                      "type": "CCSprite",
+                                                      "id": "thanks-goldyfach3ro-shadow",
+                                                      "attributes": {
+                                                        "sprite": "EXTRA VRS/icons-shadow.png",
+                                                        "scale": {
+                                                          "fit": {
+                                                            "relative": "size",
+                                                            "size": {
+                                                              "width": 64.5,
+                                                              "height": 38.7
+                                                            }
+                                                          }
+                                                        },
+                                                        "position": {
+                                                          "anchor": "bottom-left",
+                                                          "x": 0,
+                                                          "y": 0
+                                                        }
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              },
+                                              {
+                                                "type": "CCNode",
+                                                "id": "thanks-goldyfach3ro-icon-holder",
+                                                "attributes": {
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": -42,
+                                                    "y": -66.0
+                                                  },
+                                                  "z-order": 2,
+                                                  "scale": {
+                                                    "x": 1.04,
+                                                    "y": 0.955
+                                                  },
+                                                  "actions": [
+                                                    {
+                                                      "type": "Sequence",
+                                                      "repeat": true,
+                                                      "actions": [
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 1.75,
+                                                          "value": {
+                                                            "x": 0.965,
+                                                            "y": 1.05
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 0.39,
+                                                          "value": {
+                                                            "x": 0.965,
+                                                            "y": 1.05
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 1.75,
+                                                          "value": {
+                                                            "x": 1.04,
+                                                            "y": 0.955
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 0.39,
+                                                          "value": {
+                                                            "x": 1.04,
+                                                            "y": 0.955
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                },
+                                                "children": {
+                                                  "new": [
+                                                    {
+                                                      "type": "CCSprite",
+                                                      "id": "thanks-goldyfach3ro-icon",
+                                                      "attributes": {
+                                                        "sprite": "EXTRA VRS/goldyfach3ro_icon.png",
+                                                        "scale": {
+                                                          "fit": {
+                                                            "relative": "size",
+                                                            "size": {
+                                                              "width": 50.3,
+                                                              "height": 50.3
+                                                            }
+                                                          }
+                                                        },
+                                                        "position": {
+                                                          "anchor": "bottom-left",
+                                                          "x": 1.21,
+                                                          "y": 17.3
+                                                        }
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "thanks-uproxide-name",
+                                                "attributes": {
+                                                  "text": "Uproxide",
+                                                  "font": "bigFont.fnt",
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 42,
+                                                    "y": -18.75
+                                                  },
+                                                  "scale": 0.33,
+                                                  "z-order": 10
+                                                }
+                                              },
+                                              {
+                                                "type": "CCNode",
+                                                "id": "thanks-uproxide-shadow-holder",
+                                                "attributes": {
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 42,
+                                                    "y": -65.0
+                                                  },
+                                                  "z-order": 1,
+                                                  "scale": {
+                                                    "x": 0.9,
+                                                    "y": 0.9
+                                                  },
+                                                  "actions": [
+                                                    {
+                                                      "type": "Sequence",
+                                                      "repeat": true,
+                                                      "actions": [
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 1.5,
+                                                          "value": {
+                                                            "x": 1.09,
+                                                            "y": 1.09
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 0.33,
+                                                          "value": {
+                                                            "x": 1.09,
+                                                            "y": 1.09
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 1.5,
+                                                          "value": {
+                                                            "x": 0.9,
+                                                            "y": 0.9
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 0.33,
+                                                          "value": {
+                                                            "x": 0.9,
+                                                            "y": 0.9
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                },
+                                                "children": {
+                                                  "new": [
+                                                    {
+                                                      "type": "CCSprite",
+                                                      "id": "thanks-uproxide-shadow",
+                                                      "attributes": {
+                                                        "sprite": "EXTRA VRS/icons-shadow.png",
+                                                        "scale": {
+                                                          "fit": {
+                                                            "relative": "size",
+                                                            "size": {
+                                                              "width": 64.5,
+                                                              "height": 38.7
+                                                            }
+                                                          }
+                                                        },
+                                                        "position": {
+                                                          "anchor": "bottom-left",
+                                                          "x": 0,
+                                                          "y": 0
+                                                        }
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              },
+                                              {
+                                                "type": "CCNode",
+                                                "id": "thanks-uproxide-icon-holder",
+                                                "attributes": {
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 42,
+                                                    "y": -66.0
+                                                  },
+                                                  "z-order": 2,
+                                                  "scale": {
+                                                    "x": 0.965,
+                                                    "y": 1.05
+                                                  },
+                                                  "actions": [
+                                                    {
+                                                      "type": "Sequence",
+                                                      "repeat": true,
+                                                      "actions": [
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 1.5,
+                                                          "value": {
+                                                            "x": 1.04,
+                                                            "y": 0.955
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 0.33,
+                                                          "value": {
+                                                            "x": 1.04,
+                                                            "y": 0.955
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 1.5,
+                                                          "value": {
+                                                            "x": 0.965,
+                                                            "y": 1.05
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 0.33,
+                                                          "value": {
+                                                            "x": 0.965,
+                                                            "y": 1.05
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                },
+                                                "children": {
+                                                  "new": [
+                                                    {
+                                                      "type": "CCSprite",
+                                                      "id": "thanks-uproxide-icon",
+                                                      "attributes": {
+                                                        "sprite": "EXTRA VRS/uproxide_icon.png",
+                                                        "scale": {
+                                                          "fit": {
+                                                            "relative": "size",
+                                                            "size": {
+                                                              "width": 50.3,
+                                                              "height": 50.3
+                                                            }
+                                                          }
+                                                        },
+                                                        "position": {
+                                                          "anchor": "bottom-left",
+                                                          "x": 1.11,
+                                                          "y": 17.3
+                                                        }
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              },
+                                              {
+                                                "type": "CCLabelBMFont",
+                                                "id": "thanks-subsax-name",
+                                                "attributes": {
+                                                  "text": "Subsax",
+                                                  "font": "bigFont.fnt",
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 126,
+                                                    "y": -18.75
+                                                  },
+                                                  "scale": 0.33,
+                                                  "z-order": 10
+                                                }
+                                              },
+                                              {
+                                                "type": "CCNode",
+                                                "id": "thanks-subsax-shadow-holder",
+                                                "attributes": {
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 126,
+                                                    "y": -65.0
+                                                  },
+                                                  "z-order": 1,
+                                                  "scale": {
+                                                    "x": 1.09,
+                                                    "y": 1.09
+                                                  },
+                                                  "actions": [
+                                                    {
+                                                      "type": "Sequence",
+                                                      "repeat": true,
+                                                      "actions": [
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 1.65,
+                                                          "value": {
+                                                            "x": 0.9,
+                                                            "y": 0.9
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 0.36,
+                                                          "value": {
+                                                            "x": 0.9,
+                                                            "y": 0.9
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 1.65,
+                                                          "value": {
+                                                            "x": 1.09,
+                                                            "y": 1.09
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 0.36,
+                                                          "value": {
+                                                            "x": 1.09,
+                                                            "y": 1.09
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                },
+                                                "children": {
+                                                  "new": [
+                                                    {
+                                                      "type": "CCSprite",
+                                                      "id": "thanks-subsax-shadow",
+                                                      "attributes": {
+                                                        "sprite": "EXTRA VRS/icons-shadow.png",
+                                                        "scale": {
+                                                          "fit": {
+                                                            "relative": "size",
+                                                            "size": {
+                                                              "width": 64.5,
+                                                              "height": 38.7
+                                                            }
+                                                          }
+                                                        },
+                                                        "position": {
+                                                          "anchor": "bottom-left",
+                                                          "x": 0,
+                                                          "y": 0
+                                                        }
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              },
+                                              {
+                                                "type": "CCNode",
+                                                "id": "thanks-subsax-icon-holder",
+                                                "attributes": {
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 126,
+                                                    "y": -66.0
+                                                  },
+                                                  "z-order": 2,
+                                                  "scale": {
+                                                    "x": 1.04,
+                                                    "y": 0.955
+                                                  },
+                                                  "actions": [
+                                                    {
+                                                      "type": "Sequence",
+                                                      "repeat": true,
+                                                      "actions": [
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 1.65,
+                                                          "value": {
+                                                            "x": 0.965,
+                                                            "y": 1.05
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 0.36,
+                                                          "value": {
+                                                            "x": 0.965,
+                                                            "y": 1.05
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 1.65,
+                                                          "value": {
+                                                            "x": 1.04,
+                                                            "y": 0.955
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        },
+                                                        {
+                                                          "type": "ScaleTo",
+                                                          "duration": 0.36,
+                                                          "value": {
+                                                            "x": 1.04,
+                                                            "y": 0.955
+                                                          },
+                                                          "easing": "SineInOut"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                },
+                                                "children": {
+                                                  "new": [
+                                                    {
+                                                      "type": "CCSprite",
+                                                      "id": "thanks-subsax-icon",
+                                                      "attributes": {
+                                                        "sprite": "EXTRA VRS/subsax_icon.png",
+                                                        "scale": {
+                                                          "fit": {
+                                                            "relative": "size",
+                                                            "size": {
+                                                              "width": 50.3,
+                                                              "height": 50.3
+                                                            }
+                                                          }
+                                                        },
+                                                        "position": {
+                                                          "anchor": "bottom-left",
+                                                          "x": 2.11,
+                                                          "y": 16.3
+                                                        }
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              },
+                                              {
+                                                "type": "CCMenu",
+                                                "id": "virus-nav-left",
+                                                "attributes": {
+                                                  "ignore-anchor-pos": false,
+                                                  "anchor-point": {
+                                                    "x": 0.5,
+                                                    "y": 0.5
+                                                  },
+                                                  "content-size": {
+                                                    "width": 338,
+                                                    "height": 172
+                                                  },
+                                                  "position": {
+                                                    "anchor": "center",
+                                                    "x": 0,
+                                                    "y": 0
+                                                  },
+                                                  "z-order": 20
+                                                },
+                                                "children": {
+                                                  "new": [
+                                                    {
+                                                      "type": "CCMenuItemSpriteExtra",
+                                                      "id": "virus-nav-left-button",
+                                                      "attributes": {
+                                                        "sprite": "EXTRA VRS/left_button.png",
+                                                        "scale": {
+                                                          "fit": {
+                                                            "relative": "size",
+                                                            "size": {
+                                                              "width": 37.5,
+                                                              "height": 37.5
+                                                            }
+                                                          }
+                                                        },
+                                                        "position": {
+                                                          "anchor": "center",
+                                                          "x": -193.5,
+                                                          "y": 0
+                                                        },
+                                                        "z-order": 1
+                                                      },
+                                                      "event": {
+                                                        "on-activate": {
+                                                          "parent": {
+                                                            "parent": {
+                                                              "parent": {
+                                                                "children": {
+                                                                  "index": [
+                                                                    {
+                                                                      "index": 2,
+                                                                      "attributes": {
+                                                                        "visible": false
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "index": 1,
+                                                                      "attributes": {
+                                                                        "visible": true
+                                                                      }
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "after-transition": {
+    "children": {
+      "node": {
+        "main-title": {
+          "attributes": {
+            "opacity": 0,
+            "scale": 0.49,
+            "actions": [
+              {
+                "type": "Sequence",
+                "actions": [
+                  {
+                    "type": "MoveBy",
+                    "duration": 0,
+                    "value": {
+                      "x": 0,
+                      "y": 105
+                    }
+                  },
+                  {
+                    "type": "FadeIn",
+                    "duration": 0.5
+                  },
+                  {
+                    "type": "MoveBy",
+                    "duration": 1.2,
+                    "value": {
+                      "x": 0,
+                      "y": -103
+                    },
+                    "easing": "BackInOut"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "main-menu": {
+          "children": {
+            "node": {
+              "play-button": {
+                "attributes": {
+                  "scale": 0,
+                  "actions": [
+                    {
+                      "type": "ScaleTo",
+                      "duration": 0.5,
+                      "value": 1,
+                      "easing": "BackOut"
+                    }
+                  ]
+                }
+              },
+              "editor-button": {
+                "attributes": {
+                  "scale": 0,
+                  "actions": [
+                    {
+                      "type": "Sequence",
+                      "actions": [
+                        {
+                          "type": "ScaleTo",
+                          "duration": 0.2,
+                          "value": 0
+                        },
+                        {
+                          "type": "ScaleTo",
+                          "duration": 0.5,
+                          "value": 1,
+                          "easing": "BackOut"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              "icon-kit-button": {
+                "attributes": {
+                  "scale": 0,
+                  "actions": [
+                    {
+                      "type": "Sequence",
+                      "actions": [
+                        {
+                          "type": "ScaleTo",
+                          "duration": 0.2,
+                          "value": 0
+                        },
+                        {
+                          "type": "ScaleTo",
+                          "duration": 0.5,
+                          "value": 1,
+                          "easing": "BackOut"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "right-side-menu": {
+          "attributes": {
+            "opacity": 0,
+            "actions": [
+              {
+                "type": "Sequence",
+                "actions": [
+                  {
+                    "type": "MoveBy",
+                    "duration": 0,
+                    "value": {
+                      "x": 70,
+                      "y": -45
+                    }
+                  },
+                  {
+                    "type": "FadeIn",
+                    "duration": 1.8
+                  },
+                  {
+                    "type": "MoveBy",
+                    "duration": 1,
+                    "value": {
+                      "x": -70,
+                      "y": 0
+                    },
+                    "easing": "BackOut"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "close-menu": {
+          "attributes": {
+            "opacity": 0,
+            "actions": [
+              {
+                "type": "Sequence",
+                "actions": [
+                  {
+                    "type": "MoveBy",
+                    "duration": 0,
+                    "value": {
+                      "x": -50,
+                      "y": 0
+                    }
+                  },
+                  {
+                    "type": "FadeIn",
+                    "duration": 0.4
+                  },
+                  {
+                    "type": "MoveBy",
+                    "duration": 1,
+                    "value": {
+                      "x": 50,
+                      "y": 0
+                    },
+                    "easing": "BackOut"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "bottom-menu": {
+          "attributes": {
+            "opacity": 0,
+            "actions": [
+              {
+                "type": "Sequence",
+                "actions": [
+                  {
+                    "type": "MoveBy",
+                    "duration": 0,
+                    "value": {
+                      "x": 0,
+                      "y": -100
+                    }
+                  },
+                  {
+                    "type": "FadeIn",
+                    "duration": 1.2
+                  },
+                  {
+                    "type": "MoveBy",
+                    "duration": 1,
+                    "value": {
+                      "x": 0,
+                      "y": 100
+                    },
+                    "easing": "BackOut"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "player-username": {
+          "attributes": {
+            "opacity": 0,
+            "actions": [
+              {
+                "type": "Sequence",
+                "actions": [
+                  {
+                    "type": "ScaleBy",
+                    "duration": 0,
+                    "value": 0.1
+                  },
+                  {
+                    "type": "FadeIn",
+                    "duration": 0.6
+                  },
+                  {
+                    "type": "ScaleBy",
+                    "duration": 0.5,
+                    "value": 8,
+                    "easing": "BackOut"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "more-games-menu": {
+          "children": {
+            "node": {
+              "more-games-button": {
+                "attributes": {
+                  "scale": 0,
+                  "actions": [
+                    {
+                      "type": "Sequence",
+                      "actions": [
+                        {
+                          "type": "ScaleTo",
+                          "duration": 1.6,
+                          "value": 0
+                        },
+                        {
+                          "type": "ScaleTo",
+                          "duration": 0.5,
+                          "value": 1,
+                          "easing": "BackOut"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "profile-menu": {
+          "children": {
+            "node": {
+              "profile-button": {
+                "attributes": {
+                  "scale": 0,
+                  "actions": [
+                    {
+                      "type": "Sequence",
+                      "actions": [
+                        {
+                          "type": "ScaleTo",
+                          "duration": 0.8,
+                          "value": 0
+                        },
+                        {
+                          "type": "ScaleTo",
+                          "duration": 0.5,
+                          "value": 1,
+                          "easing": "BackOut"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "social-media-menu": {
+          "attributes": {
+            "opacity": 0,
+            "actions": [
+              {
+                "type": "Sequence",
+                "actions": [
+                  {
+                    "type": "MoveBy",
+                    "duration": 0,
+                    "value": {
+                      "x": -130,
+                      "y": 0
+                    }
+                  },
+                  {
+                    "type": "FadeIn",
+                    "duration": 1
+                  },
+                  {
+                    "type": "MoveBy",
+                    "duration": 0.5,
+                    "value": {
+                      "x": 130,
+                      "y": 0
+                    },
+                    "easing": "BackOut"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "main-menu-bg": {
+          "children": {
+            "node": {
+              "ground": {
+                "attributes": {
+                  "opacity": 0,
+                  "actions": [
+                    {
+                      "type": "Sequence",
+                      "actions": [
+                        {
+                          "type": "MoveBy",
+                          "duration": 0,
+                          "value": {
+                            "x": 0,
+                            "y": -100
+                          }
+                        },
+                        {
+                          "type": "FadeIn",
+                          "duration": 0.2
+                        },
+                        {
+                          "type": "MoveBy",
+                          "duration": 1,
+                          "value": {
+                            "x": 0,
+                            "y": 100
+                          },
+                          "easing": "BackOut"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

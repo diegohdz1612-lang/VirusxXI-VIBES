@@ -1,0 +1,153 @@
+{
+    "comment-cell-odd": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 150
+    },
+    "list-cell-odd": {
+        "r": 40,
+        "g": 40,
+        "b": 40,
+        "a": 110
+    },
+    "list-cell-even": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 110
+    },
+    "edit-name-bg": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 140
+    },
+    "level-search-bg": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 140
+    },
+    "level-search-bar-bg": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 140
+    },
+    "quick-search-bg": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 140
+    },
+    "difficulty-filters-bg": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 140
+    },
+    "length-filters-bg": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 140
+    },
+    "list-layer-bg": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 140
+    },
+    "comment-cell-even": {
+        "r": 30,
+        "g": 30,
+        "b": 30,
+        "a": 120
+    },
+    "comment-cell-small-odd": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 100
+    },
+    "comment-cell-small-even": {
+        "r": 30,
+        "g": 30,
+        "b": 30,
+        "a": 120
+    },
+    "comment-cell-bg-odd": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+    },
+    "comment-cell-bg-even": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+    },
+    "comment-list-layer-bg": {
+        "r": 10,
+        "g": 10,
+        "b": 10,
+        "a": 150
+    },
+    "info-description-bg": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 150
+    },
+    "edit-description-bg": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 150
+    },
+    "comment-list-outline-brown": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 0
+    },
+    "comment-list-outline-blue": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 0
+    },
+    "background": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+    },
+    "chest-opened-overlay": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+    },
+    "play-loading-outer": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+    },
+    "play-loading-center": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+    },
+    "play-loading-inner": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+    },
+    "play-loading-progress": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+    }
+}

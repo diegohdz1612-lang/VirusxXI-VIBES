@@ -1,0 +1,84 @@
+<?xml version="1.0"?>
+<plist version="1.0">
+    <dict>
+        <key>frames</key>
+        <dict>
+            <key>bird_149_001.png</key>
+            <dict>
+                <key>spriteOffset</key>
+                <string>{0,4}</string>
+                <key>spriteSize</key>
+                <string>{160,70}</string>
+                <key>spriteSourceSize</key>
+                <string>{166,78}</string>
+                <key>textureRect</key>
+                <string>{{2,84},{160,70}}</string>
+                <key>textureRotated</key>
+                <false />
+            </dict>
+            <key>bird_149_2_001.png</key>
+            <dict>
+                <key>spriteOffset</key>
+                <string>{0,1}</string>
+                <key>spriteSize</key>
+                <string>{146,51}</string>
+                <key>spriteSourceSize</key>
+                <string>{158,54}</string>
+                <key>textureRect</key>
+                <string>{{2,158},{146,51}}</string>
+                <key>textureRotated</key>
+                <false />
+            </dict>
+            <key>bird_149_3_001.png</key>
+            <dict>
+                <key>spriteOffset</key>
+                <string>{0,52}</string>
+                <key>spriteSize</key>
+                <string>{122,77}</string>
+                <key>spriteSourceSize</key>
+                <string>{122,196}</string>
+                <key>textureRect</key>
+                <string>{{166,84},{122,77}}</string>
+                <key>textureRotated</key>
+                <true />
+            </dict>
+            <key>bird_149_extra_001.png</key>
+            <dict>
+                <key>spriteOffset</key>
+                <string>{0,13}</string>
+                <key>spriteSize</key>
+                <string>{44,11}</string>
+                <key>spriteSourceSize</key>
+                <string>{151,50}</string>
+                <key>textureRect</key>
+                <string>{{247,84},{44,11}}</string>
+                <key>textureRotated</key>
+                <true />
+            </dict>
+            <key>bird_149_glow_001.png</key>
+            <dict>
+                <key>spriteOffset</key>
+                <string>{0,4}</string>
+                <key>spriteSize</key>
+                <string>{168,78}</string>
+                <key>spriteSourceSize</key>
+                <string>{172,86}</string>
+                <key>textureRect</key>
+                <string>{{2,2},{168,78}}</string>
+                <key>textureRotated</key>
+                <false />
+            </dict>
+        </dict>
+        <key>metadata</key>
+        <dict>
+            <key>format</key>
+            <integer>3</integer>
+            <key>realTextureFileName</key>
+            <string>icons/bird_149-uhd.png</string>
+            <key>size</key>
+            <string>{260, 211}</string>
+            <key>textureFileName</key>
+            <string>icons/bird_149-uhd.png</string>
+        </dict>
+    </dict>
+</plist>
